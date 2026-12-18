@@ -20,7 +20,7 @@
     "test": "bun test src/",
     "example:token-bridge": "bun examples/token_bridge_resolver_sample.ts",
     "prepare": "husky",
-    "build": "bun build src/index.ts --outdir dist && tsc --emitDeclarationOnly --outDir dist",
+    "build": "bun build src/index.ts --outdir dist --packages external && tsc --emitDeclarationOnly --outDir dist",
     "prebuild": "rm -rf dist",
     "lint": "eslint .",
     "lint:fix": "eslint --fix --report-unused-disable-directives --max-warnings 0 .",
@@ -59,6 +59,7 @@
     "@commitlint/cli": "^19.8.1",
     "@commitlint/config-conventional": "^19.8.1",
     "@eslint/js": "^9.30.1",
+    "@mysten/sui": "2.14.1",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/github": "^12.0.0",
     "@semantic-release/npm": "^13.1.1",
@@ -82,8 +83,8 @@
     "semantic-release-unsquash": "^0.3.0",
     "typescript": "^5.8.3"
   },
-  "dependencies": {
-    "@mysten/sui": "2.14.1"
+  "peerDependencies": {
+    "@mysten/sui": "^2.14.1"
   },
   "config": {
     "commitizen": {

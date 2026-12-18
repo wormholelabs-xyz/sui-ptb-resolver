@@ -4,13 +4,11 @@
   "workspaces": {
     "": {
       "name": "@wormhole-labs/sui-ptb-resolver",
-      "dependencies": {
-        "@mysten/sui": "2.14.1",
-      },
       "devDependencies": {
         "@commitlint/cli": "^19.8.1",
         "@commitlint/config-conventional": "^19.8.1",
         "@eslint/js": "^9.30.1",
+        "@mysten/sui": "2.14.1",
         "@semantic-release/changelog": "^6.0.3",
         "@semantic-release/github": "^12.0.0",
         "@semantic-release/npm": "^13.1.1",
@@ -33,6 +31,9 @@
         "semantic-release": "^25.0.1",
         "semantic-release-unsquash": "^0.3.0",
         "typescript": "^5.8.3",
+      },
+      "peerDependencies": {
+        "@mysten/sui": "^2.14.1",
       },
     },
   },
